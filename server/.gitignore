@@ -1,0 +1,70 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# ======================
+# Flask
+# ======================
+instance/
+.webassets-cache
+
+# environment variables
+.env
+*.env
+
+# Flask migrations (if using Flask-Migrate)
+migrations/
+
+# ======================
+# Jupyter / Colab
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+*.swp
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# ML / Model files
+# ======================
+*.pkl
+*.pickle
+*.joblib
+models/
+*.h5
+*.pt
+
+# ======================
+# Temporary files
+# ======================
+*.tmp
+*.temp
+
+# ======================
+# Cache
+# ======================
+.cache/
